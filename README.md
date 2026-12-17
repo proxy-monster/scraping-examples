@@ -42,7 +42,7 @@ Full reference: [Connecting to the proxies](https://github.com/proxy-monster/doc
 ## Run the tests
 
 ```bash
-# Python (3.9+)
+# Python (3.10+)
 pip install pytest "requests[socks]" "httpx[socks]" -e "scrapy-proxy-monster[test]"
 (cd scrapy-proxy-monster && pytest)
 for d in python-requests python-httpx playwright-python selenium; do (cd $d && pytest -q); done

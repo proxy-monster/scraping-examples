@@ -9,7 +9,7 @@ description = "Scrapy downloader middleware for proxy.monster proxies: rotation,
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "proxy.monster", email = "contact@proxy.monster" }]
 keywords = ["scrapy", "proxy", "middleware", "residential-proxy", "rotating-proxy", "web-scraping", "proxy.monster"]
 classifiers = [
