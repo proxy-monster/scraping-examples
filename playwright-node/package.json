@@ -1,0 +1,7 @@
+{
+  "name": "proxy-monster-playwright-example",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node example.mjs", "test": "node --test" },
+  "dependencies": { "playwright": "^1.49.0" }
+}

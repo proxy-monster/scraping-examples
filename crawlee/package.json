@@ -1,0 +1,7 @@
+{
+  "name": "proxy-monster-crawlee-example",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node example.mjs", "test": "node --test" },
+  "dependencies": { "crawlee": "^3.11.0" }
+}

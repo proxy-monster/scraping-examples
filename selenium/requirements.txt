@@ -1,0 +1,5 @@
+seleniumbase>=4.30
+# optional:
+# selenium>=4.20
+# selenium-wire==5.1.0
+# blinker==1.7.0

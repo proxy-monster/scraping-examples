@@ -1,0 +1,45 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "scrapy-proxy-monster"
+dynamic = ["version"]
+description = "Scrapy downloader middleware for proxy.monster proxies: rotation, sticky sessions, country targeting and a new IP on bans."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "proxy.monster", email = "contact@proxy.monster" }]
+keywords = ["scrapy", "proxy", "middleware", "residential-proxy", "rotating-proxy", "web-scraping", "proxy.monster"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Framework :: Scrapy",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Topic :: Internet :: Proxy Servers",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = ["scrapy>=2.6"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://proxy.monster"
+Documentation = "https://github.com/proxy-monster/docs/blob/main/docs/proxies/connection.md"
+Source = "https://github.com/proxy-monster/scraping-examples/tree/main/scrapy-proxy-monster"
+Issues = "https://github.com/proxy-monster/scraping-examples/issues"
+
+[tool.hatch.version]
+path = "src/scrapy_proxy_monster/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scrapy_proxy_monster"]
+
+[tool.pytest.ini_options]
+addopts = "--doctest-modules"
+testpaths = ["tests", "src"]
